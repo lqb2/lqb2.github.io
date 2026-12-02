@@ -1,18 +1,20 @@
 ---
-title: "Love in a F*cked-Up World: How to Build Relationships, Hook Up, and Raise Hell Together"
+title: 'Love in a F*cked-Up World: How to Build Relationships, Hook Up, and Raise Hell Together'
 author: Dean Spade
 cover: /assets/images/books/love-in-a-f-cked-up-world-how-to-build-relationships-hook-up-and-raise-hell-toge.webp
 cover_width: 300
 cover_height: 418
-goodreads: "https://www.goodreads.com/book/show/212924187"
+goodreads: https://www.goodreads.com/book/show/212924187
+highlights: ''
 review: true
-sample: false
-cover_source_url: "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1719002769i/212924187.jpg"
+year_read: 2026
 tags:
   - love
   - movement
   - queer
   - self-mastery
+cover_source_url: https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1719002769i/212924187.jpg
+sample: false
 ---
 
 What are the main ideas?
